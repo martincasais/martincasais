@@ -1,25 +1,27 @@
-# Hola, soy Martín 👋
+# Hi, I'm Martín 👋
 
-Estudio 4.º del Grado en Inteligencia Artificial en la Universidade de Santiago de Compostela (USC). Lo que más me gusta es **construir productos con IA que funcionen de verdad**: pasar de una idea a un sistema que alguien pueda usar, que dé resultados fiables y que esté desplegado, no solo en un notebook.
+I'm a final-year Artificial Intelligence student at the University of Santiago de Compostela (USC). What I enjoy most is **building AI products that actually work**: taking an idea to a system people can use, with reliable results and deployed beyond a notebook.
 
-## En qué he trabajado
+## What I've worked on
 
-- **Asistentes con LLMs sobre datos reales**: un asistente para consultar movimientos bancarios con **ABANCA** y otro sobre el Diario Oficial de Galicia con **Imaxin Software**, combinando RAG, GraphRAG y búsqueda estructurada.
-- **Sistemas fiables**: separar lo que interpreta un LLM de lo que calcula el código, validar sus salidas y medir los resultados con conjuntos de evaluación propios.
-- **Del prototipo al servicio**: APIs con FastAPI, contenedores con Docker, interfaces para probar el sistema y modelos ejecutados en local cuando los datos no pueden salir de la máquina.
+- **LLM assistants on real data**: an assistant to query bank transactions with **ABANCA** and another over the Official Gazette of Galicia with **Imaxin Software**, combining RAG, GraphRAG and structured search.
+- **Reliable systems**: separating what an LLM interprets from what code computes, validating model outputs and measuring results with custom evaluation sets.
+- **From prototype to service**: APIs with FastAPI, containers with Docker, interfaces to test the system, and local models when data can't leave the machine.
 
-> El código de los proyectos con empresas no es público por confidencialidad. 
+> The code for these university projects with companies isn't public due to confidentiality agreements. Happy to walk through the architecture in an interview.
 
-## Qué me interesa
+## What I'm interested in
 
-- **LLMs y RAG**: asistentes, búsqueda sobre documentos y agentes que resuelvan tareas reales.
-- **Visión por computador**: modelos que entienden imágenes y vídeo aplicados a productos.
-- **Llevar la IA a producción**: despliegue, evaluación continua y sistemas que se puedan mantener.
+- **LLMs and RAG**: assistants, document search and agents that solve real tasks.
+- **Computer vision**: models that understand images and video, applied to products.
+- **AI in production**: deployment, continuous evaluation and systems that are easy to maintain.
 
-## Herramientas
+## Tools
 
 `Python` `SQL` `PyTorch` `scikit-learn` `pandas` `LangChain` `Elasticsearch` `Neo4j` `Docker` `FastAPI` `Git`
 
-## Contacto
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/martincasaisblanco) · mcasaisblanco@gmail.com
+
+Open to internships and junior roles (graduating in June 2027), anywhere in Spain, abroad or remote.
